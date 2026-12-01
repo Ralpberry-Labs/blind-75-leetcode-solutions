@@ -1,0 +1,6 @@
+title: "Blind 75 LeetCode Solutions: Python Code and the Key Insight for Every Problem"
+description: "The Blind 75 LeetCode list with tested Python solutions, time and space complexity, and a one-line key insight for every problem. Study schedules, pattern cheat sheet, free alternatives for Premium problems."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
